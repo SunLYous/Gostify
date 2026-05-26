@@ -1,0 +1,12 @@
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Contracts/bin/Debug/net9.0/Gostify.Common.Contracts.deps.json
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Contracts/bin/Debug/net9.0/Gostify.Common.Contracts.dll
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Contracts/bin/Debug/net9.0/Gostify.Common.Contracts.pdb
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Contracts/obj/Debug/net9.0/Gostify.Common.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Contracts/obj/Debug/net9.0/Gostify.Common.Contracts.AssemblyInfoInputs.cache
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Contracts/obj/Debug/net9.0/Gostify.Common.Contracts.AssemblyInfo.cs
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Contracts/obj/Debug/net9.0/Gostify.Common.Contracts.csproj.CoreCompileInputs.cache
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Contracts/obj/Debug/net9.0/Gostify.Common.Contracts.sourcelink.json
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Contracts/obj/Debug/net9.0/Gostify.Common.Contracts.dll
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Contracts/obj/Debug/net9.0/refint/Gostify.Common.Contracts.dll
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Contracts/obj/Debug/net9.0/Gostify.Common.Contracts.pdb
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Contracts/obj/Debug/net9.0/ref/Gostify.Common.Contracts.dll

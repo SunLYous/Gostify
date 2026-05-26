@@ -1,0 +1,12 @@
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Utils/bin/Debug/net9.0/Gostify.Common.Utils.deps.json
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Utils/bin/Debug/net9.0/Gostify.Common.Utils.dll
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Utils/bin/Debug/net9.0/Gostify.Common.Utils.pdb
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Utils/obj/Debug/net9.0/Gostify.Common.Utils.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Utils/obj/Debug/net9.0/Gostify.Common.Utils.AssemblyInfoInputs.cache
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Utils/obj/Debug/net9.0/Gostify.Common.Utils.AssemblyInfo.cs
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Utils/obj/Debug/net9.0/Gostify.Common.Utils.csproj.CoreCompileInputs.cache
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Utils/obj/Debug/net9.0/Gostify.Common.Utils.sourcelink.json
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Utils/obj/Debug/net9.0/Gostify.Common.Utils.dll
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Utils/obj/Debug/net9.0/refint/Gostify.Common.Utils.dll
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Utils/obj/Debug/net9.0/Gostify.Common.Utils.pdb
+/Users/nabbasov/Documents/study/gostify/Gostify.Common.Utils/obj/Debug/net9.0/ref/Gostify.Common.Utils.dll

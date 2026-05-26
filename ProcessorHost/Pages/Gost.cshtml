@@ -1,0 +1,50 @@
+﻿@page
+@model ProcessorHost.Pages.IndexModel
+
+<h1 class="mb-4">Проверка списка литературы по ГОСТ</h1>
+
+<form method="post" enctype="multipart/form-data" id="gost">
+    <div class="form-group row">
+        <label asp-for="InputText" class="col-sm-4 col-form-label"></label>
+        <div class="col-sm-8">
+            <textarea asp-for="InputText" class="col-sm-8 col-form-label"
+                      rows="5" style="width: 100%;" id="message"></textarea>
+        </div>
+    </div>
+
+    <div class="form-group row">
+        <label class="col-sm-4 col-form-label">Загрузить документ</label>
+        <div class="col-sm-8">
+            <input type="file" asp-for="PdfFile" accept=".pdf,.doc,.docx,.txt" class="form-control"/>
+        </div>
+    </div>
+
+    <div class="form-group row">
+        <button type="submit" class="btn btn-primary" id="submitButton">
+            <span class="spinner-border spinner-border-sm d-none" id="submitSpinner"
+                  role="status" aria-hidden="true"></span>
+            <span id="submitText">Проверить</span>
+        </button>
+    </div>
+</form>
+
+@if (Model.Result != null)
+{
+    <div class="mt-4">
+        <h5>Результат проверки</h5>
+        @if (Model.Result.Errors.GetValueOrDefault("InputText") is null)
+        {
+            <p>@Model.Result.ValidPercentage% записей оформлены правильно</p>
+        }
+        @if (Model.Result.Errors?.Count > 0)
+        {
+            <h6>Ошибки:</h6>
+            <ol>
+                @foreach (var err in Model.Result.Errors)
+                {
+                    <li><strong>@err.Key</strong> — <span class="text-danger">@err.Value</span></li>
+                }
+            </ol>
+        }
+    </div>
+}
